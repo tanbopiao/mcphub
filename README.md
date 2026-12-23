@@ -219,3 +219,7 @@ Chinese users can also support via WeChat Pay — see [中文版](README.zh.md).
 ## 📄 License
 
 Licensed under the [Apache 2.0 License](LICENSE).
+
+---
+
+> **Agent 一键接入**：本仓为 samanhappy/mcphub 的协作 fork，产品能力与接入方法以上游官方文档为准；本仓协作口径见 [AGENTS.md](AGENTS.md)，证据口径见 [docs/EVIDENCE.md](docs/EVIDENCE.md)。
